@@ -3,8 +3,8 @@
 
 ## setup
 
-```
-lisa@MacBook-Air-van-Lisa-vdh ~ % npm create vite@latest
+``` 
+npm create vite@latest
 Need to install the following packages:
 create-vite@5.4.0
 Ok to proceed? (y) 
