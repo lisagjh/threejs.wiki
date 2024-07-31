@@ -3,6 +3,8 @@
 
 ## setup
 
+--> https://discoverthreejs.com/book/introduction/get-threejs/
+
 ``` 
 npm create vite@latest
 Need to install the following packages:
