@@ -130,3 +130,5 @@ animate();
 1. [fireship: three.js beginner tutorial](https://youtu.be/Q7AOvWpIVHU?si=2u2UA0V4vopiNjw6)
 
 2. [three.js journey: shaders](https://threejs-journey.com/lessons/shaders#fragment-shader)
+
+3. [Grote lijst met heeeel veel bronnen](https://github.com/AxiomeCG/awesome-threejs?tab=readme-ov-file)
