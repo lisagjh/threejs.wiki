@@ -134,3 +134,5 @@ animate();
 2. [three.js journey: shaders](https://threejs-journey.com/lessons/shaders#fragment-shader)
 
 3. [Grote lijst met heeeel veel bronnen](https://github.com/AxiomeCG/awesome-threejs?tab=readme-ov-file)
+
+4. [Neocities page met gave threejs sketches](https://mrdoob.neocities.org/)
