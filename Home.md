@@ -132,8 +132,8 @@ oke ben terug van vakantie (was heerlijk, lief dat je het vraagt) en wil er mete
 
 oke [dit](https://codesandbox.io/s/5w35n6) is ook wel vet. plus een [extra](https://codesandbox.io/s/ssbdsw) voorbeeld hiervan
 
-
-
+[very cool
+](https://codesandbox.io/s/ballpit-mvkqs)
 ##### Bronnen
 
 1. [fireship: three.js beginner tutorial](https://youtu.be/Q7AOvWpIVHU?si=2u2UA0V4vopiNjw6)
