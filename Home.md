@@ -125,6 +125,13 @@ animate();
 * Tubular Segments (100): This parameter defines how many segments are used to create the tube along its length around the main radius of the torus. A higher number means the tube will be smoother and more detailed. With 100 tubular segments, the tube is divided into 100 segments along its path around the torus.
 
 
+## back again
+
+oke ben terug van vakantie (was heerlijk, lief dat je het vraagt) en wil er meteen weer lekker in duiken! Ik wilde in eerste instantie graag threejs gebruiken voor mijn persoonlijke website die ik ook wil gebruiken om een stage te scoren komend jaar. ik had een gaaf idee, maar geen idee hoe ik het zou moeten maken. nu kwam ik [dit voorbeeld](https://codesandbox.io/s/9s2wd9) tegen wat met reacht three fiber is gemaakt en er heel erg op lijkt, dus misschien kan ik kijken of ik daar iets mee kan??? misschien wel weer snel hoog gegrepen maaar uh ja 
+
+
+oke [dit](https://codesandbox.io/s/5w35n6) is ook wel vet. plus een [extra](https://codesandbox.io/s/ssbdsw) voorbeeld hiervan
+
 
 
 ##### Bronnen
